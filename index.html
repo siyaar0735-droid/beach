@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Beaches of Somalia</title>
+  <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body class="bg-amber-50 text-gray-800 font-sans">
+
+  <!-- Navigation bar -->
+  <header class="bg-white shadow sticky top-0 z-50">
+    <nav class="max-w-6xl mx-auto px-4 py-4 flex flex-col md:flex-row md:justify-between md:items-center gap-3">
+      <a href="index.html" class="text-2xl font-bold text-sky-700">🌊 Beaches of Somalia</a>
+      <div class="flex flex-wrap gap-4 text-sm md:text-base">
+      <a href="index.html" class="text-sky-700 font-bold">Home</a>
+      <a href="about.html" class="text-gray-700 hover:text-sky-600">About Us</a>
+      <a href="beaches.html" class="text-gray-700 hover:text-sky-600">Popular Beaches</a>
+      <a href="activities.html" class="text-gray-700 hover:text-sky-600">Activities</a>
+      <a href="gallery.html" class="text-gray-700 hover:text-sky-600">Gallery</a>
+      <a href="contact.html" class="text-gray-700 hover:text-sky-600">Contact Us</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero section -->
+  <section class="relative h-[80vh] bg-cover bg-center" style="background-image: url('images/hero.jpg'); background-color:#0369a1;">
+    <div class="absolute inset-0 bg-sky-900/50"></div>
+    <div class="relative h-full flex flex-col justify-center items-center text-center text-white px-4">
+      <h1 class="text-4xl md:text-6xl font-bold max-w-3xl">Discover the Beautiful Beaches of Somalia</h1>
+      <p class="mt-4 text-lg max-w-2xl">Somalia has the longest coastline in mainland Africa, with golden sand, warm water and unspoiled nature along the Indian Ocean and the Gulf of Aden.</p>
+      <a href="beaches.html" class="mt-8 bg-amber-300 text-sky-900 font-bold px-8 py-3 rounded-full hover:bg-amber-200 transition">Explore Beaches</a>
+    </div>
+  </section>
+
+  <!-- Featured beaches -->
+  <section class="max-w-6xl mx-auto px-4 mt-16">
+    <div class="text-center mb-10">
+      <h2 class="text-3xl font-bold text-sky-800">Featured Beach Destinations</h2>
+      <p class="text-gray-600 mt-2">Three beautiful places to start your journey</p>
+    </div>
+    <div class="grid gap-6 md:grid-cols-3">
+      <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl hover:-translate-y-1 transition">
+        <img src="images/liido.jpg" alt="Liido Beach" class="w-full h-56 object-cover bg-sky-200">
+        <div class="p-5">
+          <h3 class="text-xl font-bold text-sky-800">Liido Beach</h3>
+          <p class="text-sm text-amber-600 font-semibold">Mogadishu</p>
+          <p class="mt-2 text-gray-600">The most famous beach in the capital.</p>
+          <a href="beaches.html" class="inline-block mt-4 bg-sky-600 text-white px-4 py-2 rounded-full hover:bg-sky-700">Explore More</a>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl hover:-translate-y-1 transition">
+        <img src="images/jazeera.jpg" alt="Jazeera Beach" class="w-full h-56 object-cover bg-sky-200">
+        <div class="p-5">
+          <h3 class="text-xl font-bold text-sky-800">Jazeera Beach</h3>
+          <p class="text-sm text-amber-600 font-semibold">Mogadishu</p>
+          <p class="mt-2 text-gray-600">A quiet beach south of Mogadishu with soft white sand and clear blue water, loved for its calm atmosphere.</p>
+          <a href="beaches.html" class="inline-block mt-4 bg-sky-600 text-white px-4 py-2 rounded-full hover:bg-sky-700">Explore More</a>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl hover:-translate-y-1 transition">
+        <img src="images/berbera.jpg" alt="Berbera Beach" class="w-full h-56 object-cover bg-sky-200">
+        <div class="p-5">
+          <h3 class="text-xl font-bold text-sky-800">Berbera Beach</h3>
+          <p class="text-sm text-amber-600 font-semibold">Berbera</p>
+          <p class="mt-2 text-gray-600">A port city on the Gulf of Aden with warm water, long sandy shores and a relaxed seaside feeling.</p>
+          <a href="beaches.html" class="inline-block mt-4 bg-sky-600 text-white px-4 py-2 rounded-full hover:bg-sky-700">Explore More</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-sky-900 text-white mt-16">
+    <div class="max-w-6xl mx-auto px-4 py-8 text-center">
+      <p class="text-xl font-bold">Beaches of Somalia</p>
+      <p class="text-sky-200 mt-1">Discover the longest coastline in mainland Africa.</p>
+      <p class="text-sky-300 text-sm mt-4">&copy; 2026 Beaches of Somalia. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
